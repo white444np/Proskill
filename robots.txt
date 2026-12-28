@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.proskillengineering.com/sitemap.xml
+Sitemap: https://proskillengineering.com/sitemap.xml
