@@ -1,0 +1,98 @@
+/* Premium layer: loaded after style.css. Delete this file and its link to undo the look. */
+.ps-site {
+    --ps-ease: cubic-bezier(.22, .61, .36, 1);
+    --bs-primary: var(--ps-yellow);
+}
+
+/* One heading and button style */
+.ps-site h1, .ps-site h2, .ps-site h3 { font-family: 'Rubik', sans-serif; letter-spacing: -.005em; }
+.ps-site .ps-section-title,
+.ps-site .ps-cta-band h2,
+.ps-site .ps-cta-final h2 { font-size: clamp(1.65rem, 3vw, 2.35rem); font-weight: 700; line-height: 1.2; }
+
+.ps-site .btn.ps-btn,
+.ps-site .btn.btn-primary:not(.btn-lg-square) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .6rem;
+    min-height: 52px;
+    padding: .75rem 1.75rem;
+    font-family: 'Rubik', sans-serif;
+    font-weight: 600;
+    border-radius: var(--ps-radius);
+    transition: transform .35s var(--ps-ease), box-shadow .35s var(--ps-ease), background-color .35s, border-color .35s, color .35s;
+}
+
+/* Colours: dark, white, yellow */
+.ps-site .btn-primary { color: var(--ps-charcoal); background: var(--ps-yellow); border-color: var(--ps-yellow); }
+.ps-site .btn-primary:hover, .ps-site .btn-primary:focus { color: var(--ps-charcoal); background: var(--ps-yellow-dark); border-color: var(--ps-yellow-dark); }
+.ps-site .text-primary { color: var(--ps-yellow) !important; }
+.ps-site .form-control:focus { border-color: var(--ps-yellow); box-shadow: 0 0 0 .2rem rgba(255, 192, 0, .25); }
+.ps-site a:focus-visible, .ps-site button:focus-visible { outline: 3px solid var(--ps-yellow); outline-offset: 2px; }
+
+/* More space */
+.ps-site .ps-section { padding: clamp(4rem, 8vw, 7.5rem) 0; }
+.ps-site .ps-section.pt-0 { padding-top: 0; }
+.ps-site .ps-section-head { margin-bottom: clamp(2.25rem, 4vw, 3.5rem); }
+
+/* Same gentle fade-in everywhere */
+.ps-site .wow { animation-duration: .8s !important; animation-delay: 0s !important; animation-timing-function: var(--ps-ease); }
+@keyframes fadeInUp { from { opacity: 0; transform: translate3d(0, 28px, 0); } to { opacity: 1; transform: none; } }
+
+/* Smooth hover */
+.ps-site .ps-service-card, .ps-site .ps-contact-card, .ps-site .ps-office-card,
+.ps-site .ps-testimonial-card, .ps-site .ps-industry {
+    transition: transform .4s var(--ps-ease), box-shadow .4s var(--ps-ease), border-color .4s;
+}
+@media (hover: hover) {
+    .ps-site .ps-service-card:hover, .ps-site .ps-contact-card:hover, .ps-site .ps-office-card:hover,
+    .ps-site .ps-testimonial-card:hover, .ps-site .ps-industry:hover { transform: translateY(-6px); box-shadow: var(--ps-shadow-hover); }
+}
+
+/* Header shrinks on scroll */
+.ps-site #spinner { display: none; }
+.ps-site .navbar .navbar-brand.ps-brand { transition: min-height .35s var(--ps-ease); }
+.ps-site .ps-navbar .nav-link { transition: padding .35s var(--ps-ease), color .25s; }
+@media (min-width: 992px) {
+    .ps-site .ps-navbar.is-shrunk .navbar-brand.ps-brand { min-height: 66px; }
+    .ps-site .ps-navbar.is-shrunk .navbar-nav .nav-link { padding-top: 1.1rem; padding-bottom: 1.1rem; }
+    .ps-site .ps-navbar.is-shrunk .ps-brand .ps-brand-suffix { margin-top: 4px; }
+}
+
+/* Hero: one headline, slow slider with slight zoom */
+.ps-site .ps-hero #header-carousel { position: relative; }
+.ps-site .ps-hero .carousel-fade .carousel-item { transition: opacity 1.4s ease-in-out; }
+.ps-site .ps-hero .carousel-item img { transform: scale(1); transition: transform 8s linear; }
+.ps-site .ps-hero .carousel-item.active img { transform: scale(1.08); }
+.ps-site .ps-hero .ps-hero-content.carousel-caption { position: absolute; z-index: 2; display: flex; align-items: center; }
+.ps-site .ps-hero .carousel-indicators { z-index: 3; }
+
+/* Industries */
+.ps-site .ps-industry {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .9rem;
+    height: 100%; padding: 2rem 1rem; text-align: center;
+    background: var(--ps-white); border: 1px solid var(--ps-border); border-radius: var(--ps-radius);
+}
+.ps-site .ps-industry i { display: flex; align-items: center; justify-content: center; width: 60px; height: 60px; font-size: 1.4rem; color: var(--ps-yellow); background: var(--ps-charcoal); border-radius: 50%; }
+.ps-site .ps-industry h3 { margin: 0; font-size: 1rem; }
+
+/* Closing banner */
+.ps-site .ps-cta-final { padding: clamp(3.5rem, 7vw, 5.5rem) 0; text-align: center; background: var(--ps-yellow); }
+.ps-site .ps-cta-final h2 { color: var(--ps-charcoal); }
+.ps-site .ps-cta-final p { max-width: 560px; margin: 0 auto 2rem; color: var(--ps-charcoal); }
+
+/* WhatsApp button (left side, clear of back-to-top) */
+.ps-site .ps-whatsapp {
+    position: fixed; left: 20px; bottom: 20px; z-index: 1030;
+    display: flex; align-items: center; justify-content: center; width: 56px; height: 56px;
+    font-size: 1.8rem; color: var(--ps-yellow); background: var(--ps-charcoal);
+    border: 2px solid var(--ps-yellow); border-radius: 50%; box-shadow: var(--ps-shadow-hover);
+    transition: transform .3s var(--ps-ease);
+}
+.ps-site .ps-whatsapp:hover { color: var(--ps-charcoal); background: var(--ps-yellow); transform: scale(1.08); }
+
+@media (prefers-reduced-motion: reduce) {
+    .ps-site .wow { animation: none !important; }
+    .ps-site .ps-hero .carousel-item img, .ps-site .ps-hero .carousel-item.active img { transform: none; transition: none; }
+}

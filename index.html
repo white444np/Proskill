@@ -86,6 +86,8 @@
 
     <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet">
+    <link href="css/premium.css" rel="stylesheet">
+    <link rel="preload" as="image" href="img/carousel-3.jpg">
 
     <script>
         // Prevent the user from going back to the thank-you page
@@ -167,7 +169,7 @@
 
     <!-- Hero Carousel Start -->
     <div class="container-fluid px-0 ps-hero">
-        <div id="header-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div id="header-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6500" data-bs-pause="false">
             <div class="carousel-indicators">
                 <button type="button" data-bs-target="#header-carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
                 <button type="button" data-bs-target="#header-carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
@@ -175,49 +177,26 @@
             <div class="carousel-inner">
                 <div class="carousel-item active">
                     <img src="img/carousel-3.jpg" alt="Engineer working on industrial piping and valves">
-                    <div class="carousel-caption">
-                        <div class="container">
-                            <div class="row">
-                                <div class="col-lg-9 col-xl-8 text-start">
-                                    <p class="ps-eyebrow ps-eyebrow-light animated fadeInUp">20 Years of Working Experience</p>
-                                    <h1 class="ps-hero-title animated fadeInUp" id="typewriter">Industrial Solution Providing Company</h1>
-                                    <p class="ps-hero-lead animated fadeInUp">Engineering Solution provider for EPC / Operator Companies in Oil &amp; Gas, Refinery, Petrochemical, Power, Chemical and Industrial plants.</p>
-                                    <div class="ps-hero-actions animated fadeInUp">
-                                        <a href="service.html" class="btn ps-btn ps-btn-primary">Our Services <i class="fa fa-arrow-right"></i></a>
-                                        <a href="contact.html" class="btn ps-btn ps-btn-outline-light">Contact Us</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
                 </div>
                 <div class="carousel-item">
                     <img src="img/carousel-4.jpg" alt="Engineers reviewing work at an industrial facility">
-                    <div class="carousel-caption">
-                        <div class="container">
-                            <div class="row">
-                                <div class="col-lg-9 col-xl-8 text-start">
-                                    <p class="ps-eyebrow ps-eyebrow-light animated fadeInUp">20 Years of Working Experience</p>
-                                    <h2 class="ps-hero-title animated fadeInUp">The Best Reliable Industry Solution</h2>
-                                    <p class="ps-hero-lead animated fadeInUp">Engineering Solution provider for EPC / Operator Companies in Oil &amp; Gas, Refinery, Petrochemical, Power, Chemical and Industrial plants.</p>
-                                    <div class="ps-hero-actions animated fadeInUp">
-                                        <a href="service.html" class="btn ps-btn ps-btn-primary">Our Services <i class="fa fa-arrow-right"></i></a>
-                                        <a href="contact.html" class="btn ps-btn ps-btn-outline-light">Contact Us</a>
-                                    </div>
-                                </div>
+                </div>
+            </div>
+            <div class="carousel-caption ps-hero-content">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-9 col-xl-8 text-start">
+                            <p class="ps-eyebrow ps-eyebrow-light animated fadeInUp">20 Years of Working Experience</p>
+                            <h1 class="ps-hero-title animated fadeInUp">Engineering Solutions for Process and Industrial Plants</h1>
+                            <p class="ps-hero-lead animated fadeInUp">We support EPC and operator companies in oil &amp; gas, refinery, petrochemical, power and chemical projects.</p>
+                            <div class="ps-hero-actions animated fadeInUp">
+                                <a href="contact.html" class="btn ps-btn ps-btn-primary">Get a Quote <i class="fa fa-arrow-right"></i></a>
+                                <a href="project.html" class="btn ps-btn ps-btn-outline-light">View Projects</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#header-carousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Next</span>
-            </button>
         </div>
     </div>
     <!-- Hero Carousel End -->
@@ -229,7 +208,7 @@
             <div class="row g-4 g-lg-5 align-items-center">
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="ps-about-media">
-                        <img class="img-fluid" src="img/about-3.jpg" alt="Engineer reviewing project data on a laptop at an industrial facility">
+                        <img loading="lazy" decoding="async" class="img-fluid" src="img/about-3.jpg" alt="Engineer reviewing project data on a laptop at an industrial facility">
                         <div class="ps-exp-badge">
                             <span class="ps-exp-number">20</span>
                             <span class="ps-exp-label">Years of<br>Experience</span>
@@ -299,13 +278,48 @@
     <!-- Facts End -->
 
 
+    <section class="ps-section ps-bg-light">
+        <div class="container">
+            <div class="ps-section-head text-center wow fadeInUp">
+                <p class="ps-eyebrow">Where We Work</p>
+                <h2 class="ps-section-title">Industries We Serve</h2>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-6 col-md-4 col-lg-3 wow fadeInUp">
+                    <div class="ps-industry"><i class="fa fa-oil-can" aria-hidden="true"></i><h3>Oil &amp; Gas</h3></div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeInUp">
+                    <div class="ps-industry"><i class="fa fa-gas-pump" aria-hidden="true"></i><h3>Refinery</h3></div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeInUp">
+                    <div class="ps-industry"><i class="fa fa-flask" aria-hidden="true"></i><h3>Petrochemical</h3></div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeInUp">
+                    <div class="ps-industry"><i class="fa fa-bolt" aria-hidden="true"></i><h3>Power</h3></div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeInUp">
+                    <div class="ps-industry"><i class="fa fa-vial" aria-hidden="true"></i><h3>Chemical</h3></div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeInUp">
+                    <div class="ps-industry"><i class="fa fa-cubes" aria-hidden="true"></i><h3>Steel</h3></div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeInUp">
+                    <div class="ps-industry"><i class="fa fa-cheese" aria-hidden="true"></i><h3>Dairy</h3></div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3 wow fadeInUp">
+                    <div class="ps-industry"><i class="fa fa-building" aria-hidden="true"></i><h3>Commercial Utilities</h3></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Features (Why Choose Us) Start -->
     <section class="ps-section ps-bg-light">
         <div class="container">
             <div class="row g-4 g-lg-5 align-items-center">
                 <div class="col-lg-5 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="ps-why-media">
-                        <img class="img-fluid" src="img/feature.jpg" alt="Engineers reviewing plans on site">
+                        <img loading="lazy" decoding="async" class="img-fluid" src="img/feature.jpg" alt="Engineers reviewing plans on site">
                     </div>
                 </div>
                 <div class="col-lg-7">
@@ -353,7 +367,7 @@
                 <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.1s">
                     <article class="ps-service-card">
                         <div class="ps-service-img">
-                            <img src="img/pip.jpg" alt="Piping design and engineering">
+                            <img loading="lazy" decoding="async" src="img/pip.jpg" alt="Piping design and engineering">
                         </div>
                         <div class="ps-service-body">
                             <span class="ps-service-num" aria-hidden="true">01</span>
@@ -365,7 +379,7 @@
                 <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.2s">
                     <article class="ps-service-card">
                         <div class="ps-service-img">
-                            <img src="img/mech.jpg" alt="Mechanical design and engineering">
+                            <img loading="lazy" decoding="async" src="img/mech.jpg" alt="Mechanical design and engineering">
                         </div>
                         <div class="ps-service-body">
                             <span class="ps-service-num" aria-hidden="true">02</span>
@@ -377,7 +391,7 @@
                 <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
                     <article class="ps-service-card">
                         <div class="ps-service-img">
-                            <img src="img/inst.jpg" alt="Instrumentation engineering">
+                            <img loading="lazy" decoding="async" src="img/inst.jpg" alt="Instrumentation engineering">
                         </div>
                         <div class="ps-service-body">
                             <span class="ps-service-num" aria-hidden="true">03</span>
@@ -419,35 +433,35 @@
             </div>
             <div class="owl-carousel ps-project-carousel">
                 <article class="ps-project-card">
-                    <div class="ps-project-img"><img src="img/p1.jpg" alt="CPP Complex - Jhagadiya Gujarat"></div>
+                    <div class="ps-project-img"><img loading="lazy" decoding="async" src="img/p1.jpg" alt="CPP Complex - Jhagadiya Gujarat"></div>
                     <div class="ps-project-info"><h3>CPP Complex - Jhagadiya Gujarat</h3></div>
                 </article>
                 <article class="ps-project-card">
-                    <div class="ps-project-img"><img src="img/p2.jpg" alt="OSBL - Petrochemicals Facilities"></div>
+                    <div class="ps-project-img"><img loading="lazy" decoding="async" src="img/p2.jpg" alt="OSBL - Petrochemicals Facilities"></div>
                     <div class="ps-project-info"><h3>OSBL - Petrochemicals Facilities</h3></div>
                 </article>
                 <article class="ps-project-card">
-                    <div class="ps-project-img"><img src="img/p3.jpg" alt="Chemical Plant Dahej-Gujarat"></div>
+                    <div class="ps-project-img"><img loading="lazy" decoding="async" src="img/p3.jpg" alt="Chemical Plant Dahej-Gujarat"></div>
                     <div class="ps-project-info"><h3>CHEMICAL PLANT DAHEJ-GUJARAT</h3></div>
                 </article>
                 <article class="ps-project-card">
-                    <div class="ps-project-img"><img src="img/p5.jpg" alt="Water Station - Houston Texas"></div>
+                    <div class="ps-project-img"><img loading="lazy" decoding="async" src="img/p5.jpg" alt="Water Station - Houston Texas"></div>
                     <div class="ps-project-info"><h3>WATER STATION- HOUSTON TEXAS</h3></div>
                 </article>
                 <article class="ps-project-card">
-                    <div class="ps-project-img"><img src="img/p6.jpg" alt="Jacketed lines tank farm project - Korea"></div>
+                    <div class="ps-project-img"><img loading="lazy" decoding="async" src="img/p6.jpg" alt="Jacketed lines tank farm project - Korea"></div>
                     <div class="ps-project-info"><h3>JACKETED LINES TANKFARM PROJECT- KOREA</h3></div>
                 </article>
                 <article class="ps-project-card">
-                    <div class="ps-project-img"><img src="img/p7.jpg" alt="Chemical Complex Houston Texas"></div>
+                    <div class="ps-project-img"><img loading="lazy" decoding="async" src="img/p7.jpg" alt="Chemical Complex Houston Texas"></div>
                     <div class="ps-project-info"><h3>CHEMICAL COMPLEX HOUSTON TEXAS</h3></div>
                 </article>
                 <article class="ps-project-card">
-                    <div class="ps-project-img"><img src="img/p8.jpg" alt="Rubber Tyre Company - Houston Texas"></div>
+                    <div class="ps-project-img"><img loading="lazy" decoding="async" src="img/p8.jpg" alt="Rubber Tyre Company - Houston Texas"></div>
                     <div class="ps-project-info"><h3>RUBBER TYRE COMPANY- HOUSTON TEXAS</h3></div>
                 </article>
                 <article class="ps-project-card">
-                    <div class="ps-project-img"><img src="img/p9.jpg" alt="Petro Chemical Jhagadiya - Gujarat"></div>
+                    <div class="ps-project-img"><img loading="lazy" decoding="async" src="img/p9.jpg" alt="Petro Chemical Jhagadiya - Gujarat"></div>
                     <div class="ps-project-info"><h3>PETRO CHEMICAL JHAGADIYA - GUJARAT</h3></div>
                 </article>
             </div>
@@ -488,7 +502,7 @@
                     <i class="fa fa-quote-right ps-testimonial-quote" aria-hidden="true"></i>
                     <blockquote class="ps-testimonial-text">Thank you, Ananda, for your dedication and hard work. Your technical skills and leadership potential are commendable. We truly appreciate your contributions and professionalism during your time with us.</blockquote>
                     <figcaption class="ps-testimonial-author">
-                        <span class="ps-testimonial-logo"><img src="img/t1.webp" alt="Petrofac logo"></span>
+                        <span class="ps-testimonial-logo"><img loading="lazy" decoding="async" src="img/t1.webp" alt="Petrofac logo"></span>
                         <span>
                             <strong>Petrofac</strong>
                             <small>Engineering &amp; Production Services</small>
@@ -499,7 +513,7 @@
                     <i class="fa fa-quote-right ps-testimonial-quote" aria-hidden="true"></i>
                     <blockquote class="ps-testimonial-text">We sincerely appreciate Ananda Ahirrao’s contribution toward the training and development of our staff in pipe stress analysis. Ananda’s expertise and support have been valuable in enhancing our team’s technical capabilities.</blockquote>
                     <figcaption class="ps-testimonial-author">
-                        <span class="ps-testimonial-logo"><img src="img/tt2.jpeg" alt="Brown &amp; Root logo"></span>
+                        <span class="ps-testimonial-logo"><img loading="lazy" decoding="async" src="img/tt2.jpeg" alt="Brown &amp; Root logo"></span>
                         <span>
                             <strong>Brown &amp; Root</strong>
                             <small>BRIS Engineering, LLC</small>
@@ -510,7 +524,7 @@
                     <i class="fa fa-quote-right ps-testimonial-quote" aria-hidden="true"></i>
                     <blockquote class="ps-testimonial-text">We proudly recognize Ananda Ahirrao for his outstanding contribution toward training and knowledge sharing. His dedication and efforts have significantly added value to our team's growth and development.</blockquote>
                     <figcaption class="ps-testimonial-author">
-                        <span class="ps-testimonial-logo"><img src="img/t3.jpeg" alt="TAAL TECH logo"></span>
+                        <span class="ps-testimonial-logo"><img loading="lazy" decoding="async" src="img/t3.jpeg" alt="TAAL TECH logo"></span>
                         <span>
                             <strong>TAAL TECH</strong>
                         </span>
@@ -521,6 +535,14 @@
     </section>
     <!-- Testimonial End -->
 
+
+    <section class="ps-cta-final">
+        <div class="container wow fadeInUp">
+            <h2>Have a project? Talk to us</h2>
+            <p>Tell us what you need and our engineers will get back to you.</p>
+            <a href="contact.html" class="btn ps-btn ps-btn-dark">Get a Quote <i class="fa fa-arrow-right"></i></a>
+        </div>
+    </section>
 
     <!-- Footer Start -->
     <footer class="container-fluid bg-dark footer ps-footer">
@@ -603,6 +625,9 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+    <script src="js/premium.js"></script>
+    <a class="ps-whatsapp" href="https://wa.me/919824920960?text=Hello%20Proskill%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+
 </body>
 
 </html>

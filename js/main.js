@@ -14,14 +14,8 @@
     // Initiate WOW.js
     new WOW().init();
 
-    // Sticky Navbar
-    $(window).scroll(function () {
-        if ($(this).scrollTop() > 300) {
-            $('.sticky-top').addClass('shadow-sm').css('top', '0px');
-        } else {
-            $('.sticky-top').removeClass('shadow-sm').css('top', '-100px');
-        }
-    });
+    // Sticky Navbar (the shrink effect is in premium.js)
+    $('.sticky-top').css('top', '0px');
 
     // Back to Top Button
     $(window).scroll(function () {
